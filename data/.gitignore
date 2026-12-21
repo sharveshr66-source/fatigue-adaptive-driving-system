@@ -1,0 +1,23 @@
+
+# Private datasets
+data/*.xlsx
+data/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Trained models
+*.h5
+*.keras
+*.onnx
+*.pkl
+*.joblib
+
+# IDE files
+.vscode/
+.idea/
